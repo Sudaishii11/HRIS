@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+.hero{ 
+  display: flex;
+  align-content: center; 
+  justify-content: center;
+  width: 100%;
+  min-height: 600px;
+  background-color: #1e293b;
+  padding: 4rem 0;
+  margin: 0;
+}
+
+.container{
+  margin-top: 150px;
+  text-align: center;
+  color: white;
+}
+
+.container h1{
+  font-size: 48px;
+  font-family: 'Bebas Neue';
+}
+
+#span-part{
+  color: #3b82f6;
+}
